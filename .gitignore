@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Results may contain sensitive data
+results/*.raw
+
+# Temp files
+*.tmp
+*.bak
